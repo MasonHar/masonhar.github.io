@@ -8,6 +8,7 @@ only unpause  after a short period and do it all over again.
 
 
 ## Classes I'm Currently Taking
+
 | Course Number | Course Name |
 | :--- | :--- | 
 | CSC 3220 | Applications Programming |
